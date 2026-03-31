@@ -1,32 +1,62 @@
-# 🚀 MLOps - Machine Learning Operations
+# Entrega individual - MLOps UdeM
 
-¡Bienvenidos al curso de **MLOps**! Aquí aprenderás a llevar tus modelos de machine learning desde el desarrollo hasta producción de manera profesional y escalable.
+## Autor
+Orión Vargas
 
-## 👨‍🏫 Tus Instructores
+## Repositorio
+Este repositorio contiene mi solución individual para la actividad del módulo introductorio de MLOps, enfocada en la continuación y mejora del notebook base de clasificación binaria.
 
-### 🌟 **[Mate](https://www.linkedin.com/in/mateo-cano-solis/)**
+## Objetivo de la actividad
+Desarrollar una versión extendida del notebook inicial, aplicando buenas prácticas de machine learning y experimentación reproducible, sin necesidad de desplegar la solución.
 
-Soy Data Scientist especializado en Machine Learning y Deep Learning a gran escala, con experiencia en personalización, sistemas de recomendación y optimización del ciclo de vida del cliente. En MercadoLibre he trabajado diseñando e implementando modelos de ranking para RecSys, así como en proyectos de Marketing Analytics orientados a la adquisición de usuarios, el aumento del engagement y la reducción del churn en MercadoPago.
+## Archivo principal
+`01-Intro-ML/01_mlops_intro_notebook.ipynb`
 
-A lo largo de estas experiencias, la práctica de MLOps se volvió esencial para poder sostener una experimentación continua, escalable y reproducible, lo que me motivó a profundizar en su adopción y a compartir estas prácticas en este curso.
+## Mejoras implementadas
+En esta entrega se realizaron las siguientes modificaciones sobre el notebook original:
 
-### 🌟 **[Maca](https://www.linkedin.com/in/mar%C3%ADa-camila-durango-999224202/)**
+- Prueba de estrategias alternativas de imputación para variables numéricas.
+- Creación de nuevas variables derivadas (*feature engineering*).
+- Uso de `BinaryEncoder` para variables categóricas.
+- Uso de `MinMaxScaler` para variables numéricas.
+- Entrenamiento del modelo con `RandomForestClassifier`.
+- Búsqueda de mejores hiperparámetros mediante `GridSearchCV`.
+- Prueba de diferentes configuraciones de partición de datos (*train/test split*).
+- Evaluación e interpretación de métricas de desempeño.
 
-MLOps Engineer y Software Engineer con 7 años de experiencia en desarrollo de producto y soluciones de alta calidad. He trabajado extensivamente en la **creación de pipelines de ML** y arquitectura de sistemas de machine learning. Actualmente trabajo en **Mercado Libre** en el equipo de recomendaciones del Marketplace, donde últimamente me he enfocado más en el lado del desarrollo de software. Amo codear y compartir todo lo que he aprendido sobre MLOps, desarrollo de software y arquitectura de sistemas en producción.
+## Enfoque metodológico
+La solución se construyó bajo una lógica de pipeline de machine learning, con separación entre:
 
-## 🎯 ¿Qué Aprenderás?
+1. preparación de datos  
+2. transformación de variables  
+3. entrenamiento del modelo  
+4. ajuste de hiperparámetros  
+5. evaluación del rendimiento  
 
-En este curso dominarás:
+Esto permite una ejecución reproducible y reduce riesgos de *data leakage*.
 
-- **🔧 Setup y Herramientas** - Configuración de entornos profesionales con Python, Git y gestores de dependencias modernos
-- **📊 ML Tracking** - Seguimiento de experimentos y versionado de modelos con MLflow
-- **🔄 Orquestación** - Automatización de pipelines con Prefect
-- **🚀 Deployment** - Despliegue de modelos como servicios web con Flask y Docker
-- **📈 Monitoreo** - Observabilidad y métricas de modelos en producción
-- **🏗️ Proyecto Final** - Implementación end-to-end de un sistema MLOps completo
+## Métricas analizadas
+Para evaluar el desempeño del modelo se revisaron, entre otras, las siguientes métricas:
 
-## 💡 Filosofía del Curso
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+- Matriz de confusión
 
-Creemos en el **aprendizaje práctico**. Cada concepto se acompaña de ejercicios hands-on y proyectos reales que podrás aplicar inmediatamente en tu trabajo.
+Además, se incluyó interpretación de resultados para identificar cuál métrica resulta más útil según el tipo de error que se quiera priorizar.
 
-**¡Empecemos este viaje hacia el dominio de MLOps juntos!** 🎉
+## Herramientas utilizadas
+- Python
+- pandas
+- numpy
+- scikit-learn
+- category_encoders
+- matplotlib
+- seaborn
+
+## Estructura relevante del repositorio
+```text
+01-Intro-ML/
+└── 01_mlops_intro_notebook.ipynb
